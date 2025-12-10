@@ -1,0 +1,82 @@
+{
+    "tasks": [
+        {
+            "id": 1763143610,
+            "title": "dffs",
+            "description": "fkfrfkenkenkf",
+            "created_by": 1,
+            "created_at": "2025-11-14T18:06:50+00:00",
+            "deadline": "",
+            "comment": "",
+            "status": "progress",
+            "priority": 0
+        },
+        {
+            "id": 1763143703,
+            "title": "projek a",
+            "description": "dejeijeijijijjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "created_by": 1,
+            "created_at": "2025-11-14T18:08:23+00:00",
+            "deadline": "2025-11-22",
+            "comment": "",
+            "file_url": "assets/storage/57/project_task_files/pt_691773a6125038.00344322_",
+            "file_urls": [
+                "assets/storage/57/project_task_files/pt_691773a6125038.00344322_",
+                "assets/storage/57/project_task_files/pt_691773e22dcc49.30621909_",
+                "assets/storage/57/project_task_files/pt_691774a1a04eb5.38697636_",
+                "assets/storage/57/project_task_files/pt_691774bf5e84e5.41815977_"
+            ],
+            "priority": 0
+        },
+        {
+            "id": 1763145704,
+            "title": "ddds",
+            "description": "",
+            "created_by": 1,
+            "created_at": "2025-11-14T18:41:44+00:00",
+            "status": "todo"
+        },
+        {
+            "id": 1763146634,
+            "title": "rferg",
+            "description": "",
+            "status": "progress",
+            "created_by": 1,
+            "created_at": "2025-11-14T18:57:14+00:00",
+            "deadline": "",
+            "priority": 0
+        },
+        {
+            "id": 1763146640,
+            "title": "ssvfrve",
+            "description": "",
+            "status": "done",
+            "created_by": 1,
+            "created_at": "2025-11-14T18:57:20+00:00"
+        },
+        {
+            "id": 1763146819,
+            "title": "tgtrhrr",
+            "description": "",
+            "created_by": 1,
+            "created_at": "2025-11-14T19:00:19+00:00"
+        },
+        {
+            "id": 1763146829,
+            "title": "a",
+            "description": "",
+            "created_by": 1,
+            "created_at": "2025-11-14T19:00:29+00:00"
+        },
+        {
+            "id": 1763147436,
+            "title": "ssss",
+            "description": "blablabla",
+            "created_by": 1,
+            "created_at": "2025-11-14T19:10:36+00:00",
+            "deadline": "2025-11-18",
+            "priority": 1,
+            "status": "progress"
+        }
+    ]
+}
